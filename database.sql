@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS fsadexam;
+USE fsadexam;
+
+CREATE TABLE IF NOT EXISTS payment (
+    id INT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    pay_date DATE NOT NULL,
+    status VARCHAR(30) NOT NULL,
+    amount DOUBLE NOT NULL,
+    method VARCHAR(30) NOT NULL
+);
